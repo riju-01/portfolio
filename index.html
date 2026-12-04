@@ -3,22 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Riju Saha | LLM Engineer & Backend Developer</title>
+    <title>Riju Saha | AI Engineer — LLM Infrastructure & RL Environments</title>
+    <meta name="description" content="Riju Saha — AI Engineer at Turing building LLM infrastructure, long-horizon benchmarks and RL environments, plus production-grade FastAPI microservices. Published researcher.">
+    <meta name="author" content="Riju Saha">
+    <meta name="keywords" content="Riju Saha, AI Engineer, LLM Infrastructure, RL Environments, Benchmarking, FastAPI, Python, Backend Developer, Turing, SDLCBench">
+    <meta name="theme-color" content="#f97316">
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Riju Saha | AI Engineer — LLM Infrastructure & RL Environments">
+    <meta property="og:description" content="AI Engineer building LLM infrastructure, long-horizon benchmarks and RL environments, plus production-grade microservices at Turing.">
+    <meta property="og:url" content="https://riju-01.github.io/portfolio/">
+    <meta property="og:image" content="https://riju-01.github.io/portfolio/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Riju Saha, written in stars. AI Engineer, LLM Infrastructure and RL Environments.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://riju-01.github.io/portfolio/og-image.png">
+    <meta name="twitter:title" content="Riju Saha | AI Engineer">
+    <meta name="twitter:description" content="AI Engineer building LLM infrastructure, benchmarks and RL environments at Turing.">
+    <!-- Emoji favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Cursor glow effect -->
-    <div class="cursor-glow" id="cursorGlow"></div>
-    
-    <!-- Matrix rain background -->
-    <canvas id="matrixCanvas"></canvas>
-    
-    <!-- Subtle grid background -->
-    <div class="bg-grid"></div>
-    
+    <!-- Starfield background -->
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+
+
     <!-- Navigation -->
     <nav class="nav" id="nav">
         <div class="nav-container">
@@ -30,6 +45,7 @@
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="Riju_Saha_Resume.pdf" target="_blank" rel="noopener" class="nav-link">Résumé</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=iamriju01@gmail.com&su=Job%20Opportunity%20-%20Interested%20in%20Hiring%20You&body=Hi%20Riju%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20potential%20opportunity%20with%20you.%0A%0A%5BPlease%20share%20details%20about%20the%20role%2C%20company%2C%20and%20any%20other%20relevant%20information%5D%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ABest%20regards%2C%0A%5BYour%20Name%5D" target="_blank" rel="noopener" class="nav-cta">Hire Me</a>
@@ -48,7 +64,9 @@
             <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
             <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
             <li><a href="#research" class="mobile-nav-link">Research</a></li>
+            <li><a href="Riju_Saha_Resume.pdf" target="_blank" rel="noopener" class="mobile-nav-link">Résumé</a></li>
             <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            <li class="mobile-cta"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=iamriju01@gmail.com&su=Job%20Opportunity%20-%20Interested%20in%20Hiring%20You&body=Hi%20Riju%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20potential%20opportunity%20with%20you.%0A%0A%5BPlease%20share%20details%20about%20the%20role%2C%20company%2C%20and%20any%20other%20relevant%20information%5D%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ABest%20regards%2C%0A%5BYour%20Name%5D" target="_blank" rel="noopener" class="btn btn-primary mobile-hire">Hire Me</a></li>
         </ul>
     </div>
 
@@ -63,16 +81,15 @@
                 Hi, I'm <span class="name-highlight">Riju Saha</span>
             </h1>
             <div class="hero-title">
-                <span id="typingText"></span><span class="cursor">|</span>
+                <span class="role-rotator" id="roleRotator">AI Engineer</span>
             </div>
             <p class="hero-description">
-                I build <strong>production-grade LLM systems</strong>, design <strong>agentic workflows</strong>, 
-                and architect <strong>scalable microservices</strong>. Currently leading AI engineering 
-                initiatives at Turing with <span data-experience-text>1.5+ years</span> of hands-on experience.
+                I build <strong>LLM infrastructure</strong>, <strong>long-horizon benchmarks</strong>, and <strong>RL environments</strong>.
+                Currently an AI Engineer at <strong>Turing</strong>.
             </p>
             <div class="hero-stats">
                 <div class="stat-item">
-                    <span class="stat-number" data-experience-start="2024-09-01">1.5+</span>
+                    <span class="stat-number" data-experience-start="2024-09-01">2+</span>
                     <span class="stat-label">Years Experience</span>
                 </div>
                 <div class="stat-item">
@@ -92,29 +109,7 @@
                     </svg>
                 </a>
                 <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <div class="code-card">
-                <div class="code-header">
-                    <div class="code-dots">
-                        <span></span><span></span><span></span>
-                    </div>
-                    <span class="code-filename">profile.py</span>
-                </div>
-                <pre class="code-body"><code><span class="code-keyword">class</span> <span class="code-class">Developer</span>:
-    name = <span class="code-string">"Riju Saha"</span>
-    role = <span class="code-string">"Backend Product Engineer (AI Systems)"</span>
-    
-    skills = [
-        <span class="code-string">"Python"</span>,
-        <span class="code-string">"FastAPI"</span>,
-        <span class="code-string">"LLM Systems"</span>,
-        <span class="code-string">"Prompt Orchestration"</span>
-    ]
-    
-    <span class="code-keyword">def</span> <span class="code-function">build</span>(self):
-        <span class="code-keyword">return</span> <span class="code-string">"AI Systems"</span></code></pre>
+                <a href="Riju_Saha_Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Download Résumé</a>
             </div>
         </div>
     </section>
@@ -124,22 +119,24 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-label">About Me</span>
-                <h2 class="section-title">Building the Future of AI Systems</h2>
+                <h2 class="section-title">Building the Infrastructure Behind AI Systems</h2>
             </div>
             <div class="about-content">
                 <div class="about-text">
                     <p class="about-lead">
-                        I'm an <strong>LLM Engineer</strong> and <strong>Backend Developer</strong> specializing 
-                        in Python and FastAPI, with hands-on experience building production-grade, LLM-driven microservices.
+                        I'm an <strong>AI Engineer</strong> specializing in <strong>Python microservices</strong>,
+                        <strong>FastAPI</strong>, and AI-powered applications, with production experience building
+                        scalable LLM systems and RL benchmark environments.
                     </p>
                     <p>
-                        My expertise spans <strong>prompt orchestration</strong>, <strong>agentic workflow automation</strong>, 
-                        <strong>taxonomy-based classification systems</strong>, and <strong>model evaluation pipelines</strong>. 
-                        I focus on creating scalable backend architectures with reliable AI behavior.
+                        My work spans <strong>RAG pipelines</strong>, <strong>prompt orchestration</strong>,
+                        <strong>structured output systems</strong>, <strong>model evaluation frameworks</strong>, and RESTful APIs.
+                        I also build full-stack internal tools with React, Next.js, and TypeScript to support AI workflows and product development.
                     </p>
                     <p>
-                        Currently working at <strong>Turing</strong> as an LLM Python Developer, POD Lead, and Team Lead, 
-                        where I architect and develop AI-powered systems that solve real-world problems at scale.
+                        At <strong>Turing</strong>, I progressed from individual contributor to leading a distributed team of
+                        <strong>60+ engineers and reviewers</strong> as POD Lead, before transitioning into AI Engineering —
+                        where I now build infrastructure for <strong>SDLCBench</strong>, a long-horizon SDLC-based benchmark and RL environment.
                     </p>
                     <div class="about-highlights">
                         <div class="highlight-item">
@@ -169,35 +166,58 @@
                     <h3 class="skills-title">Technical Skills</h3>
                     <div class="skills-grid">
                         <div class="skill-group">
-                            <h4>Languages & Frameworks</h4>
+                            <h4>Languages</h4>
                             <div class="skill-tags">
                                 <span class="skill-tag">Python</span>
-                                <span class="skill-tag">FastAPI</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">TypeScript</span>
                                 <span class="skill-tag">SQL</span>
-                                <span class="skill-tag">Pydantic</span>
                             </div>
                         </div>
                         <div class="skill-group">
-                            <h4>AI & LLM Engineering</h4>
+                            <h4>AI / LLM Engineering</h4>
                             <div class="skill-tags">
-                                <span class="skill-tag">LLM-driven Microservices</span>
-                                <span class="skill-tag">Prompt Orchestration</span>
-                                <span class="skill-tag">Agentic Workflow Automation</span>
-                                <span class="skill-tag">Model Evaluation Pipelines</span>
-                                <span class="skill-tag">Taxonomy-based Classification</span>
+                                <span class="skill-tag">LangChain</span>
+                                <span class="skill-tag">RAG</span>
+                                <span class="skill-tag">Prompt Engineering</span>
+                                <span class="skill-tag">AI Agents</span>
+                                <span class="skill-tag">Model Evaluation</span>
+                                <span class="skill-tag">RLHF</span>
+                                <span class="skill-tag">SFT</span>
+                                <span class="skill-tag">RL Environments &amp; Benchmarking</span>
                             </div>
                         </div>
                         <div class="skill-group">
-                            <h4>Backend & Architecture</h4>
+                            <h4>Backend &amp; Architecture</h4>
                             <div class="skill-tags">
-                                <span class="skill-tag">Microservices</span>
+                                <span class="skill-tag">FastAPI</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Express.js</span>
                                 <span class="skill-tag">REST APIs</span>
-                                <span class="skill-tag">Scalable Backend Design</span>
-                                <span class="skill-tag">End-to-end LLM Systems</span>
+                                <span class="skill-tag">Microservices</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                                <span class="skill-tag">Redis</span>
                             </div>
                         </div>
                         <div class="skill-group">
-                            <h4>Languages</h4>
+                            <h4>Frontend</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">React.js</span>
+                                <span class="skill-tag">Next.js</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Cloud &amp; DevOps</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">GCP</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Containerization</span>
+                                <span class="skill-tag">CI/CD</span>
+                                <span class="skill-tag">Git</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Languages Spoken</h4>
                             <div class="skill-tags">
                                 <span class="skill-tag">English</span>
                                 <span class="skill-tag">Hindi</span>
@@ -223,7 +243,7 @@
                         <div class="company-logo">T</div>
                         <div class="company-info">
                             <h3>Turing</h3>
-                            <span class="company-type">AI & Software Development</span>
+                            <span class="company-type">AI &amp; Software Development</span>
                         </div>
                     </div>
                     <div class="exp-meta">
@@ -231,40 +251,68 @@
                         <span class="exp-location">Remote</span>
                     </div>
                 </div>
-                <div class="exp-roles">
-                    <span class="role-tag primary">LLM Python Developer</span>
-                    <span class="role-tag">POD Lead</span>
-                    <span class="role-tag">Team Lead</span>
-                    <span class="role-tag">Backend Developer</span>
-                </div>
                 <div class="exp-description">
-                    <p>Leading the development of production-grade AI systems and LLM-driven microservices. 
-                    Managing cross-functional teams to deliver scalable solutions for enterprise clients.</p>
+                    <p>Progressed from individual contributor to leading a distributed team of 60+, then into AI Engineering —
+                    contributing across the full AI product lifecycle. Here's the path:</p>
                 </div>
-                <div class="exp-achievements">
-                    <h4>Key Contributions</h4>
-                    <ul>
-                        <li>
-                            <strong>Built Chain-of-Thought Orchestration Engine</strong> – Developed a microservice 
-                            for structured reasoning using modular prompt pipelines
-                        </li>
-                        <li>
-                            <strong>Architected Prompt Management System</strong> – Created centralized backend 
-                            for storing, versioning, and orchestrating prompts across LLM applications
-                        </li>
-                        <li>
-                            <strong>Designed Taxonomy Classification Service</strong> – Built API-driven system 
-                            for hierarchical taxonomies and metadata enrichment
-                        </li>
-                        <li>
-                            <strong>Led Agent Benchmarking Initiative</strong> – Created CLI-agnostic scaffold 
-                            to benchmark agents against multiple models
-                        </li>
-                        <li>
-                            <strong>Team Leadership</strong> – Managing POD of developers, conducting code reviews, 
-                            and ensuring delivery of high-quality AI solutions
-                        </li>
-                    </ul>
+
+                <div class="timeline">
+                    <div class="timeline-progress" aria-hidden="true"></div>
+                    <!-- Role 1: AI Engineer (current) -->
+                    <div class="timeline-item current">
+                        <div class="timeline-role-head">
+                            <span class="timeline-role">AI Engineer</span>
+                            <span class="current-badge">Current</span>
+                        </div>
+                        <p class="timeline-context">Infrastructure for SDLCBench — a long-horizon SDLC-based benchmark and RL environment.</p>
+                        <ul>
+                            <li>Infra engineer on <strong>SDLCBench</strong>, a long-horizon benchmark and RL environment evaluating AI agents on real engineering work drawn from private enterprise codebases — not isolated coding puzzles.</li>
+                            <li>Support <strong>long-horizon (10–20 hour) task workloads</strong> modeled on senior practitioners — software engineers, PMs, and QA — operating with harnesses like Claude Code, Codex, and Claude Cowork.</li>
+                            <li>Build infrastructure for tasks spanning email/chat triage, code changes, tracker updates, PRDs, design documents, and architecture docs, with outputs validated against human solutions.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 2: Backend Developer -->
+                    <div class="timeline-item">
+                        <div class="timeline-role-head">
+                            <span class="timeline-role">Backend Developer</span>
+                        </div>
+                        <p class="timeline-context">Production FastAPI microservices powering AI training and evaluation.</p>
+                        <ul>
+                            <li>Built and deployed production <strong>FastAPI microservices</strong> powering AI training, prompt orchestration, and model evaluation pipelines.</li>
+                            <li>Designed scalable REST APIs with Python, Node.js, PostgreSQL, Redis, and GCP infrastructure.</li>
+                            <li>Implemented <strong>RAG-based retrieval and evaluation workflows</strong>, enabling faster experimentation and benchmarking.</li>
+                            <li>Containerized services with Docker and built full-stack internal tools in React, Next.js, and TypeScript.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 3: POD Lead / Team Lead -->
+                    <div class="timeline-item">
+                        <div class="timeline-role-head">
+                            <span class="timeline-role">POD Lead / Team Lead</span>
+                        </div>
+                        <p class="timeline-context">Led a distributed team of 60+ reviewers and engineers.</p>
+                        <ul>
+                            <li>Led and managed a distributed team of <strong>60+ reviewers and engineers</strong> responsible for LLM evaluation, labeling, and workflow operations.</li>
+                            <li>Executed end-to-end project deliveries for client engagements, ensuring quality standards and timeline adherence.</li>
+                            <li>Worked hands-on with OpenCLAW and S3 Annotator for trainer task pipelines, QC, and structured evaluation.</li>
+                            <li>Mentored engineers on prompt design and model behavior analysis, and coordinated teams across regions.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 4: LLM Python Developer -->
+                    <div class="timeline-item">
+                        <div class="timeline-role-head">
+                            <span class="timeline-role">LLM Python Developer</span>
+                        </div>
+                        <p class="timeline-context">Where it started — building the core LLM services.</p>
+                        <ul>
+                            <li>Built a <strong>Chain-of-Thought orchestration engine</strong> using modular prompt pipelines and FastAPI.</li>
+                            <li>Developed a centralized <strong>Prompt Management &amp; Orchestration Service</strong> for versioning prompts across LLM apps.</li>
+                            <li>Created an <strong>AI Taxonomy Classification &amp; Metadata Service</strong> for hierarchical LLM classification.</li>
+                            <li>Built a <strong>CLI-agnostic agent benchmarking scaffold</strong> to evaluate any CLI agent against any model via a unified interface.</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -276,61 +324,66 @@
             <div class="section-header">
                 <span class="section-label">Projects</span>
                 <h2 class="section-title">What I've Built</h2>
-                <p class="section-subtitle">Production-grade AI systems and tools developed at Turing</p>
+                <p class="section-subtitle">Production-grade AI systems, benchmarks, and tools developed at Turing</p>
+            </div>
+            <div class="project-filters" role="tablist" aria-label="Filter projects">
+                <span class="filter-indicator" aria-hidden="true"></span>
+                <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+                <button class="filter-btn" role="tab" aria-selected="false" data-filter="infra">Benchmarks &amp; Infra</button>
+                <button class="filter-btn" role="tab" aria-selected="false" data-filter="llm">LLM Services</button>
+                <button class="filter-btn" role="tab" aria-selected="false" data-filter="research">Research</button>
             </div>
             <div class="projects-grid">
-                <!-- Project 1 -->
-                <article class="project-card featured">
+                <article class="project-card featured" data-cat="infra">
                     <div class="project-header">
-                        <span class="project-icon">🔗</span>
-                        <span class="project-tag">Featured</span>
+                        <span class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span>
+                        <span class="project-tag">Current · Featured</span>
+                    </div>
+                    <h3 class="project-title">SDLCBench — Long-Horizon SDLC Benchmark &amp; RL Environment</h3>
+                    <p class="project-description">A long-horizon benchmark and RL environment that evaluates AI agents on real enterprise engineering work, not isolated coding puzzles. I work on its environment infrastructure.</p>
+                    <ul class="project-points">
+                            <li>10–20 hour tasks modeled on senior SWEs, PMs, and QA engineers</li>
+                            <li>Runs against agent harnesses like Claude Code, Codex, and Claude Cowork</li>
+                            <li>Agent outputs validated against real human solutions</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>RL Environments</span>
+                        <span>Benchmarking</span>
+                        <span>Infra</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-cat="llm">
+                    <div class="project-header">
+                        <span class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span>
                     </div>
                     <h3 class="project-title">Chain-of-Thought Orchestration Engine</h3>
-                    <p class="project-description">
-                        A sophisticated microservice that generates <strong>structured Chain-of-Thought reasoning</strong> 
-                        using modular prompt pipelines. The system breaks down complex queries into logical reasoning 
-                        steps, enabling more accurate and explainable AI responses.
-                    </p>
-                    <div class="project-features">
-                        <h4>Key Features:</h4>
-                        <ul>
-                            <li>Modular prompt pipeline architecture for flexible reasoning strategies</li>
-                            <li>Support for multiple LLM backends with unified interface</li>
-                            <li>Structured output parsing with Pydantic validation</li>
-                            <li>Reasoning step decomposition and tracing</li>
-                            <li>RESTful API with FastAPI for easy integration</li>
-                        </ul>
-                    </div>
+                    <p class="project-description">A FastAPI microservice that generates structured Chain-of-Thought reasoning through modular prompt pipelines, improving traceability of LLM outputs.</p>
+                    <ul class="project-points">
+                            <li>Modular prompt pipelines for different reasoning strategies</li>
+                            <li>Multiple LLM backends behind one interface</li>
+                            <li>Structured, Pydantic-validated outputs</li>
+                    </ul>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>FastAPI</span>
                         <span>LangChain</span>
                         <span>Pydantic</span>
-                        <span>LLM</span>
                     </div>
                 </article>
 
-                <!-- Project 2 -->
-                <article class="project-card">
+                <article class="project-card" data-cat="llm">
                     <div class="project-header">
-                        <span class="project-icon">📝</span>
+                        <span class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span>
                     </div>
-                    <h3 class="project-title">Prompt Management & Orchestration Service</h3>
-                    <p class="project-description">
-                        A <strong>centralized backend system</strong> for storing, versioning, and orchestrating 
-                        prompts across multiple LLM applications. Ensures consistency, traceability, and 
-                        easy rollback capabilities for production AI systems.
-                    </p>
-                    <div class="project-features">
-                        <h4>Key Features:</h4>
-                        <ul>
-                            <li>Git-like versioning system for prompt templates</li>
-                            <li>A/B testing support for prompt variations</li>
-                            <li>Environment-based prompt deployment (dev/staging/prod)</li>
-                            <li>Usage analytics and performance tracking</li>
-                            <li>Role-based access control for team collaboration</li>
-                        </ul>
-                    </div>
+                    <h3 class="project-title">Prompt Management &amp; Orchestration Service</h3>
+                    <p class="project-description">A centralized backend for storing, versioning, and orchestrating prompts across multiple LLM applications at scale.</p>
+                    <ul class="project-points">
+                            <li>Git-like versioning and rollback for prompt templates</li>
+                            <li>A/B testing of prompt variations</li>
+                            <li>Environment-based deployment across dev, staging, and prod</li>
+                    </ul>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>FastAPI</span>
@@ -339,119 +392,59 @@
                     </div>
                 </article>
 
-                <!-- Project 3 -->
-                <article class="project-card">
+                <article class="project-card" data-cat="llm">
                     <div class="project-header">
-                        <span class="project-icon">🏷️</span>
+                        <span class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span>
                     </div>
-                    <h3 class="project-title">AI Taxonomy Classification & Metadata Service</h3>
-                    <p class="project-description">
-                        An <strong>API-driven service</strong> for managing hierarchical taxonomies used for 
-                        LLM classification and metadata enrichment. Powers intelligent content categorization 
-                        across enterprise applications.
-                    </p>
-                    <div class="project-features">
-                        <h4>Key Features:</h4>
-                        <ul>
-                            <li>Hierarchical taxonomy tree management with CRUD operations</li>
-                            <li>Multi-label classification support</li>
-                            <li>Confidence scoring and threshold-based filtering</li>
-                            <li>Batch processing for high-volume classification</li>
-                            <li>Integration with existing LLM pipelines</li>
-                        </ul>
-                    </div>
+                    <h3 class="project-title">AI Taxonomy Classification &amp; Metadata Service</h3>
+                    <p class="project-description">An API-driven service that manages hierarchical taxonomies for LLM classification and metadata enrichment across pipelines.</p>
+                    <ul class="project-points">
+                            <li>Hierarchical taxonomy management with full CRUD</li>
+                            <li>Multi-label classification with confidence thresholds</li>
+                            <li>Batch processing for high-volume pipelines</li>
+                    </ul>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>FastAPI</span>
                         <span>LLM</span>
-                        <span>Classification</span>
                     </div>
                 </article>
 
-                <!-- Project 4 -->
-                <article class="project-card">
+                <article class="project-card" data-cat="infra">
                     <div class="project-header">
-                        <span class="project-icon">📋</span>
+                        <span class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg></span>
                     </div>
-                    <h3 class="project-title">Use-Case & Workflow Repository Service</h3>
-                    <p class="project-description">
-                        A microservice that stores and delivers <strong>standardized use-case definitions</strong> 
-                        and <strong>agentic workflow templates</strong>. Enables rapid deployment of AI solutions 
-                        by providing reusable, tested workflow patterns.
-                    </p>
-                    <div class="project-features">
-                        <h4>Key Features:</h4>
-                        <ul>
-                            <li>Template library for common agentic workflows</li>
-                            <li>Parameterized workflow definitions with validation</li>
-                            <li>Version control for workflow iterations</li>
-                            <li>Documentation generation for each use-case</li>
-                            <li>Integration hooks for monitoring and logging</li>
-                        </ul>
-                    </div>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>Workflows</span>
-                        <span>Templates</span>
-                    </div>
-                </article>
-
-                <!-- Project 5 -->
-                <article class="project-card">
-                    <div class="project-header">
-                        <span class="project-icon">🔬</span>
-                    </div>
-                    <h3 class="project-title">CLI-Agnostic Agent Comparison System</h3>
-                    <p class="project-description">
-                        A <strong>benchmarking scaffold</strong> to evaluate any CLI agent against any model 
-                        via an LLM Gateway or API keys. Uses a single standardized agent interface for 
-                        fair and reproducible comparisons.
-                    </p>
-                    <div class="project-features">
-                        <h4>Key Features:</h4>
-                        <ul>
-                            <li>Unified interface supporting multiple agent frameworks</li>
-                            <li>Standardized benchmark suite with diverse task types</li>
+                    <h3 class="project-title">CLI-Agnostic Agent Benchmarking System</h3>
+                    <p class="project-description">A unified scaffold to benchmark any CLI agent against any model via an LLM Gateway or direct API, for fair, standardized comparisons across teams.</p>
+                    <ul class="project-points">
+                            <li>One standard interface across agent frameworks</li>
                             <li>Automated scoring and metrics collection</li>
-                            <li>Comparative analysis reports with visualizations</li>
-                            <li>Support for custom evaluation criteria</li>
-                        </ul>
-                    </div>
+                            <li>Comparative reports across agents and models</li>
+                    </ul>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>CLI</span>
                         <span>Benchmarking</span>
-                        <span>Agent Systems</span>
+                        <span>Agents</span>
                     </div>
                 </article>
 
-                <!-- Project 6 - Research -->
-                <article class="project-card">
+                <article class="project-card" data-cat="research">
                     <div class="project-header">
-                        <span class="project-icon">🧬</span>
+                        <span class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="m17 6-2.5-2.5"/><path d="m14 8-1-1"/><path d="m7 18 2.5 2.5"/><path d="m3.5 14.5.5.5"/><path d="m20 9 .5.5"/><path d="m6.5 12.5 1 1"/><path d="m16.5 10.5 1 1"/><path d="m10 16 1.5 1.5"/></svg></span>
                         <span class="project-tag research">Research</span>
                     </div>
-                    <h3 class="project-title">EOE Disease Detection Using Gene Expression Analysis</h3>
-                    <p class="project-description">
-                        A <strong>machine learning research project</strong> on Eosinophilic Esophagitis (EoE) 
-                        gene detection. Analyzed gene expression datasets to identify potential disease markers 
-                        using novel optimization techniques.
-                    </p>
-                    <div class="project-features">
-                        <h4>Key Features:</h4>
-                        <ul>
+                    <h3 class="project-title">EoE Disease Detection via Gene Expression Analysis</h3>
+                    <p class="project-description">Machine learning research on gene selection for Eosinophilic Esophagitis, published in Springer Nature's Biochemical Genetics.</p>
+                    <ul class="project-points">
                             <li>Novel simulated annealing-based feature selection</li>
-                            <li>Gene expression dataset analysis and preprocessing</li>
-                            <li>Identification of key biomarkers for GI diseases</li>
-                            <li>Published in Springer Nature (Biochemical Genetics)</li>
-                        </ul>
-                    </div>
+                            <li>Identified key biomarkers for GI diseases</li>
+                            <li>ACM India B.Tech Project Competition finalist</li>
+                    </ul>
                     <div class="project-tech">
                         <span>Python</span>
                         <span>Machine Learning</span>
                         <span>Bioinformatics</span>
-                        <span>Research</span>
                     </div>
                 </article>
             </div>
@@ -462,10 +455,10 @@
     <section class="section research" id="research">
         <div class="container">
             <div class="section-header">
-                <span class="section-label">Research & Achievements</span>
+                <span class="section-label">Research &amp; Achievements</span>
                 <h2 class="section-title">Academic Contributions</h2>
             </div>
-            
+
             <!-- Publication -->
             <div class="publication-card">
                 <div class="pub-badge">
@@ -478,13 +471,13 @@
                     </svg>
                     <span>Published Research Paper</span>
                 </div>
-                
+
                 <h3 class="pub-title">
-                    A New Differential Gene Expression Based Simulated Annealing for Solving 
-                    Gene Selection Problem: A Case Study on Eosinophilic Esophagitis and 
+                    A New Differential Gene Expression Based Simulated Annealing for Solving
+                    Gene Selection Problem: A Case Study on Eosinophilic Esophagitis and
                     Few Other Gastro-intestinal Diseases
                 </h3>
-                
+
                 <div class="pub-meta">
                     <div class="pub-venue">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -500,23 +493,23 @@
                             <line x1="8" y1="2" x2="8" y2="6"/>
                             <line x1="3" y1="10" x2="21" y2="10"/>
                         </svg>
-                        <span>December 6, 2024</span>
+                        <span>December 2024</span>
                     </div>
                 </div>
-                
+
                 <p class="pub-abstract">
-                    Developed a <strong>simulated annealing-based method</strong> for gene selection, 
-                    identifying key genes associated with gastrointestinal diseases. The research presents 
-                    novel optimization strategies for improved feature selection in genomic datasets, 
+                    Developed a <strong>simulated annealing-based method</strong> for gene selection,
+                    identifying key genes associated with gastrointestinal diseases. The research presents
+                    novel optimization strategies for improved feature selection in genomic datasets,
                     contributing to early disease detection methodologies.
                 </p>
-                
+
                 <div class="pub-authors">
-                    <strong>Authors:</strong> Koushiki Sinha, Sanchari Chakraborty, Arohit Bardhan, 
+                    <strong>Authors:</strong> Koushiki Sinha, Sanchari Chakraborty, Arohit Bardhan,
                     <span class="author-highlight">Riju Saha</span>, Srijan Chakraborty, Surama Biswas
                 </div>
-                
-                <a href="https://link.springer.com/journal/10528" target="_blank" rel="noopener" class="pub-link">
+
+                <a href="https://link.springer.com/article/10.1007/s10528-024-10987-z" target="_blank" rel="noopener" class="pub-link">
                     <span>View Publication</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
@@ -525,16 +518,16 @@
                     </svg>
                 </a>
             </div>
-            
+
             <!-- Achievement -->
             <div class="achievement-card">
-                <div class="achievement-icon">🏆</div>
+                <div class="achievement-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
                 <div class="achievement-content">
                     <span class="achievement-tag">Competition Finalist</span>
                     <h3>ACM India B.Tech Project Competition (2024)</h3>
                     <p>
-                        Selected as a <strong>finalist</strong> among nationwide participants for the research project: 
-                        "Uncovering Unique Genes In Eosinophilic Esophagitis And Other Gastrointestinal Diseases: 
+                        Selected as a <strong>finalist</strong> among nationwide participants for the research project:
+                        "Uncovering Unique Genes In Eosinophilic Esophagitis And Other Gastrointestinal Diseases:
                         A Simulated Annealing Approach"
                     </p>
                     <a href="https://india.acm.org/" target="_blank" rel="noopener" class="achievement-link">
@@ -547,13 +540,13 @@
                     </a>
                 </div>
             </div>
-            
+
             <!-- Education -->
             <div class="education-card">
-                <div class="edu-icon">🎓</div>
+                <div class="edu-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
                 <div class="edu-content">
                     <span class="edu-years">2020 - 2024</span>
-                    <h3>Bachelor of Technology in Computer Science & Engineering</h3>
+                    <h3>Bachelor of Technology in Computer Science &amp; Engineering</h3>
                     <p class="edu-school">Meghnad Saha Institute of Technology, Kolkata</p>
                     <div class="edu-score">
                         <span class="score-label">CGPA</span>
@@ -571,11 +564,11 @@
                 <span class="section-label">Contact</span>
                 <h2 class="section-title">Let's Work Together</h2>
                 <p class="section-subtitle">
-                    I'm currently open to new opportunities in LLM Engineering, Backend Development, 
-                    and AI Systems Architecture. Feel free to reach out!
+                    I'm open to opportunities in AI Engineering, LLM Infrastructure, and Backend Development.
+                    Based in Kolkata, India — working remotely. Feel free to reach out!
                 </p>
             </div>
-            
+
             <div class="contact-grid">
                 <a href="mailto:iamriju01@gmail.com" class="contact-card">
                     <div class="contact-icon">
@@ -589,19 +582,19 @@
                         <span class="contact-value">iamriju01@gmail.com</span>
                     </div>
                 </a>
-                
-                <a href="tel:+919836118344" class="contact-card">
+
+                <a href="https://github.com/riju-01" target="_blank" rel="noopener" class="contact-card">
                     <div class="contact-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
                         </svg>
                     </div>
                     <div class="contact-info">
-                        <span class="contact-label">Phone</span>
-                        <span class="contact-value">+91 9836118344</span>
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">github.com/riju-01</span>
                     </div>
                 </a>
-                
+
                 <a href="https://linkedin.com/in/riju-saha-102705254" target="_blank" rel="noopener" class="contact-card">
                     <div class="contact-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -616,7 +609,7 @@
                     </div>
                 </a>
             </div>
-            
+
             <div class="contact-cta">
                 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=iamriju01@gmail.com&su=Job%20Opportunity%20-%20Interested%20in%20Hiring%20You&body=Hi%20Riju%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20I'm%20interested%20in%20discussing%20a%20potential%20opportunity%20with%20you.%0A%0A%5BPlease%20share%20details%20about%20the%20role%2C%20company%2C%20and%20any%20other%20relevant%20information%5D%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ABest%20regards%2C%0A%5BYour%20Name%5D" target="_blank" rel="noopener" class="btn btn-primary btn-large">
                     <span>Hire Me</span>
@@ -632,8 +625,8 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p>Designed & Built by <strong>Riju Saha</strong></p>
-                <p class="footer-copyright">© 2024 All rights reserved.</p>
+                <p>Designed &amp; Built by <strong>Riju Saha</strong></p>
+                <p class="footer-copyright">© <span id="footerYear">2026</span> All rights reserved.</p>
             </div>
         </div>
     </footer>
