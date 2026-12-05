@@ -2184,3 +2184,7 @@ html.dragging-name, html.dragging-name * { cursor: grabbing !important; -webkit-
 @media (max-width: 768px) {
     .project-tech span { font-size: 0.75rem; }
 }
+
+/* Two contact cards (Email, LinkedIn): centre them as a pair */
+.contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin-left: auto; margin-right: auto; }
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
